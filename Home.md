@@ -8,4 +8,6 @@ Install [RVM](https://rvm.io/)
 
 `rvm install ruby-3.0.0`
 
+[Use debugger in VSCode](https://github.com/Microsoft/vscode-recipes/tree/master/debugging-Ruby-on-Rails)
+
 
